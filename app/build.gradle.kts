@@ -18,8 +18,8 @@ android {
         applicationId = "com.rk.gharstock"
         minSdk = 24
         targetSdk = 37
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.1.0"
     }
 
     // Release signing is read from keystore.properties (not committed). Without it the
@@ -84,6 +84,7 @@ dependencies {
     debugImplementation(libs.androidx.ui.tooling)
 
     implementation(libs.androidx.navigation.compose)
+    implementation(libs.androidx.datastore.preferences)
     implementation(libs.kotlinx.serialization.json)
 
     implementation(libs.hilt.android)

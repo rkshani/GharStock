@@ -10,6 +10,8 @@ import com.rk.gharstock.feature.medicine.data.FamilyMemberRepositoryImpl
 import com.rk.gharstock.feature.medicine.data.MedicineRepositoryImpl
 import com.rk.gharstock.feature.medicine.domain.FamilyMemberRepository
 import com.rk.gharstock.feature.medicine.domain.MedicineRepository
+import com.rk.gharstock.feature.onboarding.data.DataStoreOnboardingRepository
+import com.rk.gharstock.feature.onboarding.domain.OnboardingRepository
 import com.rk.gharstock.feature.report.data.ReportRepositoryImpl
 import com.rk.gharstock.feature.report.domain.ReportRepository
 import com.rk.gharstock.feature.settings.data.CatalogRepositoryImpl
@@ -53,4 +55,7 @@ interface RepositoryModule {
 
     @Binds
     fun bindMedicineRepository(impl: MedicineRepositoryImpl): MedicineRepository
+
+    @Binds
+    fun bindOnboardingRepository(impl: DataStoreOnboardingRepository): OnboardingRepository
 }

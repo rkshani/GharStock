@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get started</string>
+    <string name="onboarding_page_indicator">Page %1$d of %2$d</string>
+
+    <string name="onboarding_welcome_title">Welcome to Ghar Stock</string>
+    <string name="onboarding_welcome_body">Groceries, pantry stock and family medicines — all in one simple app. Works fully offline, no sign-up, no ads.</string>
+
+    <string name="onboarding_shopping_title">Smart shopping lists</string>
+    <string name="onboarding_shopping_body">Make separate lists for Kiryana, Sabzi or Medical Store. Tick items as you buy them and move them to stock in one tap.</string>
+
+    <string name="onboarding_stock_title">Know what\'s at home</string>
+    <string name="onboarding_stock_body">Track items in your fridge, kitchen and store room. Items turn orange when they are about to expire and red once expired.</string>
+
+    <string name="onboarding_medicine_title">Family medicines</string>
+    <string name="onboarding_medicine_body">Keep every family member\'s medicines, dose schedule and pill count in one place, and see today\'s doses on the home screen.</string>
+</resources>
